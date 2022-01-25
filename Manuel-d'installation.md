@@ -1,5 +1,3 @@
-Work in progress
-
 ## Prérequis
 - Serveur PHP 7.4 et MySQL 
 - Avoir un compte [Open weather map](https://home.openweathermap.org/) et conserver la [clé API](https://openweathermap.org/api)
