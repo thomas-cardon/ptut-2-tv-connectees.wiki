@@ -1,5 +1,3 @@
-# Manuel d'installation du projet
-
 Work in progress
 
 ## Prérequis
