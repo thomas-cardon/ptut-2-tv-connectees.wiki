@@ -23,11 +23,11 @@ Pour concevoir cette amélioration, plusieurs étudiants contribuent à ce proje
 * [Baraka Ahmed](https://github.com/Baraka-AHMED)
 * [Manaud Calixte](https://github.com/CalixteManaud)
 * [Mohamed Labidi]
-* [Benigne Demetz]
+* [Benigne Demetz](https://github.com/BenigneDemetz)
 
 <p align="right"><a href="#top">Revenir en haut</a></p>
 
-# Objectives
+# Objectifs
 
 Grâce à notre tuteur, nous avons réussi à fixer plusieurs objectifs:
 
