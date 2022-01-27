@@ -4,7 +4,7 @@
 
 
 ## A préparer
-- Connaitre ses identifiants **MySql**.
+- Connaitre ses identifiants **MySQL**.
 - Créer une **base de données** pour l'instance du site.
 - Télécharger **les extensions** suivantes : 
 	- [Members – Membership & User Role Editor Plugin](https://wordpress.org/plugins/members/).
